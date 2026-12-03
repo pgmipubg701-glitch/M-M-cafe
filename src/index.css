@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #FBFAF7;
+  --color-paper-warm: #F5F3EC;
+  --color-ink: #26342E;
+  --color-muted: #718078;
+  --color-line: #E7E5DF;
+  --color-sage: #47725E;
+  --color-sage-dark: #345646;
+  --color-sage-soft: #E8F0EB;
+  --color-gold: #C38B42;
+  --color-gold-soft: #F9F1E4;
+  --color-rose: #F6EBE5;
+  --color-rose-ink: #B43F3B;
+
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #FBFAF7;
+    color: #26342E;
+    font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #FBFAF7;
+    color: #26342E;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+.bistro-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7E5DF;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(43, 57, 48, 0.08);
+}
+
+.bistro-eyebrow {
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #718078;
+  font-weight: 600;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+}

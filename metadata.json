@@ -1,0 +1,6 @@
+{
+  "name": "M&M Restro Cafe RMS",
+  "description": "Pure-vegetarian restaurant management system with a quiet-bistro customer QR menu and role-separated workspaces for Owner, Manager, Chef, Cashier, and Waiter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
