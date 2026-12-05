@@ -184,6 +184,11 @@ async function startServer() {
     };
   }
 
+  // Keep-Alive Ping (for UptimeRobot — no database calls)
+  app.get('/api/ping', (_req: Request, res: Response) => {
+    res.json({ status: 'ok', message: 'Server is awake' });
+  });
+
   // Health Check
   app.get('/api/health', async (_req: Request, res: Response) => {
     try {
